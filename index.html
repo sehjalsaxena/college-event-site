@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechNova College Fest 2026 - talks, music and student showcases">
+    <title>TechNova College Fest 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>TechNova College Fest 2026</h1>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="#register">Register</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="hero">
+        <img src="images/hero.webp" alt="TechNova College Fest poster" width="800" height="450">
+        <p class="lead">Join us on 20 November at the Main Auditorium for talks, music and student showcases.</p>
+        <p id="countdown" aria-live="polite"></p>
+      </section>
+
+      <section id="events">
+        <h2>Event Highlights</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="images/talk.webp" alt="Tech talk session" width="800" height="450" loading="lazy">
+            <h3>Tech Talks</h3>
+            <p>Keynotes and panels from industry and alumni.</p>
+          </article>
+          <article class="card">
+            <img src="images/music.webp" alt="Music night" width="800" height="450" loading="lazy">
+            <h3>Music Night</h3>
+            <p>Live bands and open-mic performances.</p>
+          </article>
+          <article class="card">
+            <img src="images/showcase.webp" alt="Student showcase" width="800" height="450" loading="lazy">
+            <h3>Student Showcase</h3>
+            <p>Projects, demos and posters by students.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="register">
+        <h2>Register</h2>
+        <form id="regForm">
+          <label for="name">Name</label>
+          <input id="name" type="text" required>
+          <label for="email">Email</label>
+          <input id="email" type="email" required>
+          <button type="submit">Register</button>
+        </form>
+        <p id="formMsg" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer"><p>&copy; 2026 TechNova | College Event Website</p></footer>
+    
+  </body>
+</html>
